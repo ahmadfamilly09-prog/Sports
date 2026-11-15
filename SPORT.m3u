@@ -1,11 +1,5 @@
 #EXTM3U
-=========================================== sports ===============================================
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/indonesia/spotv.png" group-title="INDONESIA",IDS: SPOTV VIP
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34406
-
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/indonesia/spotv.png" group-title="INDONESIA",IDS: SPOTV 2 VIP
-http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/34405
-
+=========================================== sports ==============================================
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUdL8HE4KYHPSgzpZrLAoCMLFQNLbqtjc3WvjfsbdMDFHYyJ8XMknX0WU&s=10" group-title="Sports",BEIN SPORTS 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
