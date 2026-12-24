@@ -1,5 +1,10 @@
 #EXTM3U
 =========================================== sports ==============================================
+#EXTINF:-1 xui-id="10940" tvg-id="" tvg-name="SportStars 1" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQ4eO-71_NgkCYIk_uWOtjpWrySYTWH8cma2aM1LlXfoeA4cIVaJ2QggTZ-4UDxYx0BtG660HCbMqbNzdrs_oFkB95F-FRsEBF7iTdgaD5qmxPITmiIbc4a1va3nY0Aw5ZWnqPlfJNjsrXB49sarLPFXFy04xz8pdJMWFmlMESb1BHZI2xuaPsUg5pBGQ/s700/Sportstars.png" group-title="ShareExt@Relax",Sportstars 1 (xcpro)
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnqqlQubbnL98KWUsrIYRwac
+#EXTINF:-1 xui-id="10941" tvg-id="" tvg-name="SportStars 2" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ92GVOE8oakgJ1PKinsPnbIBOZe3auFltULLM2mkp8_Z6z0bTk_HXEGowdbwVG4YKNPr3bp9OFzjSwyrtxy9nHi5pBXtkm3ktgypKU6L_7EQMwYXmcjCmahYwN3wNyM5htegKR1qJNjWmHzCSVYEwmvyiA4pMcY7JCKz_zLncPXJhe3V-nmZU2FU6Xa4/s700/Sportstars2.png" group-title="ShareExt@Relax",Sportstars 2 (xcpro)
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcngBOQI3Ry8gXmnVvVTGkcAQ
+
 #EXTINF:-1 tvg-id="119" tvg-logo="https://www.visionplus.id/images/repository/856/522856-LOGO-m.png" group-title="ShareExt@Relax",SPOTV (V+KEY)
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
